@@ -1,0 +1,4 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+cbhlabtst.uantwerpen.be	TRUE	/	FALSE	1999999999	BIGipServer~nuac~TSTUASYS_pool	2616633743.32885.0000
+
